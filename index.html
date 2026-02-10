@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imposter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Player Selection Screen -->
+        <div id="player-select" class="screen active">
+            <h1>Imposter Game</h1>
+            <p>Select number of players:</p>
+            <input type="number" id="num-players" min="3" max="10" value="4">
+            <button id="next-to-imposter">Next</button>
+        </div>
+
+        <!-- Imposter Selection Screen -->
+        <div id="imposter-select" class="screen">
+            <h1>Select Imposters</h1>
+            <p>Number of imposters (1 or 2):</p>
+            <input type="number" id="num-imposters" min="1" max="2" value="1">
+            <button id="start-game">Start Game</button>
+            <button id="back-to-players">Back</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game" class="screen">
+            <h1>Game Time</h1>
+            <div id="reveal-area">
+                <p id="player-number">Player 1</p>
+                <button id="reveal-btn">Reveal Card</button>
+                <div id="card" class="hidden">
+                    <p id="card-text"></p>
+                </div>
+            </div>
+            <button id="next-player" class="hidden">Next Player</button>
+            <button id="restart" class="hidden">Restart Game</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
